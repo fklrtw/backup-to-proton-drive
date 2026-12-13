@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/fklrtw/backup-to-proton-drive/compare/v0.1.0...v0.1.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** bump @protontech/drive-sdk ([bb10c80](https://github.com/fklrtw/backup-to-proton-drive/commit/bb10c80b07c9639688ffb923fb8d644cc631c390))
+
 ## 0.1.0 (2026-11-24)
 
 

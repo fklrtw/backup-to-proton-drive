@@ -1,6 +1,6 @@
 {
   "name": "backup-to-proton-drive",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One-way SHA1-verified backup synchronization from local directories to Proton Drive using @protontech/drive-sdk",
   "main": "dist/index.js",
   "repository": {
